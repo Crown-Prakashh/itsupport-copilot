@@ -132,4 +132,4 @@ MIT
 
 ## 🙋 Author
 
-Built by [Prakash](www.linkedin.com/in/bhandariprakash2004) — feel free to connect!
+Built by [Prakash] (www.linkedin.com/in/bhandariprakash2004) — feel free to connect!
