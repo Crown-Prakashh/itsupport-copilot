@@ -55,7 +55,7 @@ For every IT issue submitted, the agent responds with a structured format:
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/itsupport-copilot.git
+git clone https://github.com/crown-prakashh/itsupport-copilot.git
 cd itsupport-copilot
 ```
 
@@ -132,4 +132,4 @@ MIT
 
 ## 🙋 Author
 
-Built by [Prakash](https://linkedin.com/in/YOUR_PROFILE) — feel free to connect!
+Built by [Prakash](www.linkedin.com/in/bhandariprakash2004) — feel free to connect!
