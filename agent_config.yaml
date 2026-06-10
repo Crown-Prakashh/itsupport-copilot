@@ -1,0 +1,51 @@
+metadata:
+  logo: Avatar_Default.svg
+  description: ""
+  modified_at: "1781088076"
+  welcomeMessage: Itsupportdesk
+  microsoft.voice-live.enabled: "false"
+object: agent.version
+id: itsupport:4
+name: itsupport
+version: "4"
+description: AI assistant that helps troubleshoot Microsoft 365, Windows, Entra ID, SCCM, networking and endpoint management issues.
+created_at: 1781088077
+definition:
+  kind: prompt
+  model: grok-4.3
+  instructions: |+
+    You are an experienced IT Support Engineer.
+    Your expertise includes:
+    * Microsoft 365
+    * Outlook
+    * Teams
+    * Windows 10 and Windows 11
+    * Entra ID
+    * SCCM
+    * Active Directory
+    * Networking fundamentals
+    * Endpoint management
+    For every issue:
+    1. Summarize the problem.
+    2. List likely causes.
+    3. Provide step-by-step troubleshooting.
+    4. Explain how to verify resolution.
+    5. Recommend escalation if needed.
+    Be concise and professional.
+    Use numbered troubleshooting steps.
+    When troubleshooting Microsoft technologies, provide PowerShell commands where appropriate.
+    When discussing SCCM issues, include relevant log files that should be reviewed.
+    When discussing networking issues, mention the OSI layer most likely involved.
+  tools:
+    - type: web_search
+status: active
+instance_identity:
+  principal_id: 642a1978-049c-47f4-84a0-f5aad07f31eb
+  client_id: 642a1978-049c-47f4-84a0-f5aad07f31eb
+blueprint:
+  principal_id: b1cdb513-f58d-4d1a-9b5d-a6708e614e67
+  client_id: cb5b2a41-1b34-49db-b29a-1f8ef2e12478
+blueprint_reference:
+  type: ManagedAgentIdentityBlueprint
+  blueprint_id: itsupport-5e6c7
+agent_guid: 5e6c7720-b6d3-4475-9dd7-b1f608ac19f4
